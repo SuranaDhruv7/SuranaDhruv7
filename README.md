@@ -15,6 +15,7 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-25234A?style=for-the-badge&logo=linkedin&logoColor=00C9D8)](https://www.linkedin.com/in/dhruvsurana7/)
 [![GitHub](https://img.shields.io/badge/GITHUB-25234A?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/SuranaDhruv7)
 [![Gmail](https://img.shields.io/badge/GMAIL-25234A?style=for-the-badge&logo=gmail&logoColor=EA4335)](https://mail.google.com/mail/?view=cm&fs=1&to=dhruvsurana826@gmail.com)
+[![Resume](https://img.shields.io/badge/RESUME-25234A?style=for-the-badge&logo=readthedocs&logoColor=00C9D8)](Dhruv_Surana_Resume.pdf)
 
 **[About](#01--the-person-behind-the-data)** &nbsp;|&nbsp; **[Projects](#02--project-spotlight)** &nbsp;|&nbsp; **[Toolkit](#03--the-toolkit)** &nbsp;|&nbsp; **[Process](#05--how-i-build)**
 
@@ -178,6 +179,12 @@ An experimental translation system built by implementing a Transformer architect
 ![NLP](https://img.shields.io/badge/NLP-17172F?style=flat-square&logoColor=00C9D8)
 ![Transformers](https://img.shields.io/badge/Transformers-17172F?style=flat-square&logoColor=00C9D8)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-17172F?style=flat-square&logoColor=00C9D8)
+![Mathematics & Advanced Statistics](https://img.shields.io/badge/Mathematics_%26_Advanced_Statistics-17172F?style=flat-square)
+![Supervised Learning](https://img.shields.io/badge/Supervised_Learning-17172F?style=flat-square)
+![Unsupervised Learning](https://img.shields.io/badge/Unsupervised_Learning-17172F?style=flat-square)
+![Reinforcement Learning](https://img.shields.io/badge/Reinforcement_Learning-17172F?style=flat-square)
+![Feature Engineering](https://img.shields.io/badge/Feature_Engineering-17172F?style=flat-square)
+![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-17172F?style=flat-square)
 
 **05 — BUILD & EXPERIMENT**
 
@@ -255,11 +262,10 @@ An experimental translation system built by implementing a Transformer architect
 
 [![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-00C9D8?style=for-the-badge&logo=linkedin&logoColor=10102B)](https://www.linkedin.com/in/dhruvsurana7/)
 [![Gmail](https://img.shields.io/badge/EMAIL_ME-00C9D8?style=for-the-badge&logo=gmail&logoColor=10102B)](https://mail.google.com/mail/?view=cm&fs=1&to=dhruvsurana826@gmail.com)
+[![Resume](https://img.shields.io/badge/VIEW_RESUME-00C9D8?style=for-the-badge&logo=readthedocs&logoColor=10102B)](Dhruv_Surana_Resume.pdf)
 
 <br/>
 
 **MAKE DATA MEAN SOMETHING.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0B1026,55:132A4F,100:0E4A57&height=100&section=footer" />
 
 </div>
