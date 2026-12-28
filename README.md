@@ -2,16 +2,17 @@
 
 <div align="center">
 
-<img width="100%" src="banner.svg" alt="Dhruv Surana: Data Analyst, Data Scientist, AI/ML Enthusiast" />
+<a href="https://dhruvportfolio.streamlit.app" title="Open my portfolio"><img width="100%" src="banner.svg" alt="Dhruv Surana: Data Analyst, Data Scientist, AI/ML Enthusiast, AI/ML Engineer, AI/ML Developer" /></a>
 
 <br/>
 
-### DATA ANALYST &nbsp; / &nbsp; DATA SCIENTIST &nbsp; / &nbsp; AI/ML ENTHUSIAST
+### DATA ANALYST &nbsp; / &nbsp; DATA SCIENTIST &nbsp; / &nbsp; AI/ML ENTHUSIAST &nbsp; / &nbsp; AI/ML ENGINEER &nbsp; / &nbsp; AI/ML DEVELOPER
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2600&pause=800&color=00C9D8&center=true&vCenter=true&width=600&lines=Finding+patterns+in+data.;Turning+ideas+into+working+models.;Building+to+understand+what's+possible." />
 
 <br/>
 
+[![Portfolio: dhruvportfolio.streamlit.app](https://img.shields.io/badge/dhruvportfolio.streamlit.app-00C9D8?style=for-the-badge&logo=streamlit&logoColor=10102B)](https://dhruvportfolio.streamlit.app "Open my Streamlit portfolio")
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-25234A?style=for-the-badge&logo=linkedin&logoColor=00C9D8)](https://www.linkedin.com/in/dhruvsurana7/)
 [![GitHub](https://img.shields.io/badge/GITHUB-25234A?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/SuranaDhruv7)
 [![Gmail](https://img.shields.io/badge/GMAIL-25234A?style=for-the-badge&logo=gmail&logoColor=EA4335)](https://mail.google.com/mail/?view=cm&fs=1&to=dhruvsurana826@gmail.com)
@@ -24,6 +25,13 @@
 <br/>
 
 ## 01 / THE PERSON BEHIND THE DATA
+
+<img src="divider.svg" width="100%" alt="" />
+
+```python
+dhruv = Person(focus=["analysis", "experimentation", "intelligent systems"])
+dhruv.fit(curiosity, real_projects)
+```
 
 I like working at the intersection of **analysis, experimentation and intelligent systems**. I started with understanding data and building dashboards, and have been expanding that foundation into machine learning, deep learning and natural language processing.
 
@@ -55,6 +63,12 @@ I like working at the intersection of **analysis, experimentation and intelligen
 ---
 
 ## 02 / PROJECT SPOTLIGHT
+
+<img src="divider.svg" width="100%" alt="" />
+
+```python
+projects.head(6)  # analytics, ML, deep learning, NLP
+```
 
 *A few projects from my analytics and AI/ML journey.*
 
@@ -145,6 +159,15 @@ An experimental translation system built by implementing a Transformer architect
 
 ## 03 / THE TOOLKIT
 
+<img src="divider.svg" width="100%" alt="" />
+
+```python
+import pandas as pd
+import numpy as np
+import tensorflow as tf
+from sklearn.model_selection import train_test_split
+```
+
 <div align="center">
 
 **01 — PROGRAMMING & DATA**
@@ -199,6 +222,12 @@ An experimental translation system built by implementing a Transformer architect
 
 ## 04 / BEYOND THE SPOTLIGHT
 
+<img src="divider.svg" width="100%" alt="" />
+
+```python
+experiments.explore(["regression", "classification", "clustering"])
+```
+
 <details>
 <summary><b>⌁ Machine Learning & Data Exploration</b></summary>
 
@@ -234,19 +263,21 @@ An experimental translation system built by implementing a Transformer architect
 
 ## 05 / HOW I BUILD
 
+<img src="divider.svg" width="100%" alt="" />
+
 <div align="center">
 
-<table>
-<tr>
-<td align="center"><b>01</b><br/>QUESTION</td>
-<td align="center">→</td>
-<td align="center"><b>02</b><br/>EXPLORE</td>
-<td align="center">→</td>
-<td align="center"><b>03</b><br/>EXPERIMENT</td>
-<td align="center">→</td>
-<td align="center"><b>04</b><br/>IMPROVE</td>
-</tr>
-</table>
+</div>
+
+```mermaid
+flowchart LR
+    A[(Data)] --> B[Question] --> C[Explore] --> D[Experiment] --> E[Improve]
+    E -.->|iterate| B
+    classDef ds fill:#132A4F,stroke:#5EEAD4,color:#F0F9FF
+    class A,B,C,D,E ds
+```
+
+<div align="center">
 
 *Understand the problem. Learn from the data. Test ideas. Make it better.*
 
@@ -258,8 +289,11 @@ An experimental translation system built by implementing a Transformer architect
 
 ## LET'S CONNECT
 
+<img src="divider.svg" width="100%" alt="" />
+
 **Interested in data, AI/ML, meaningful projects and new opportunities.**
 
+[![Portfolio: dhruvportfolio.streamlit.app](https://img.shields.io/badge/dhruvportfolio.streamlit.app-00C9D8?style=for-the-badge&logo=streamlit&logoColor=10102B)](https://dhruvportfolio.streamlit.app "Open my Streamlit portfolio")
 [![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-00C9D8?style=for-the-badge&logo=linkedin&logoColor=10102B)](https://www.linkedin.com/in/dhruvsurana7/)
 [![Gmail](https://img.shields.io/badge/EMAIL_ME-00C9D8?style=for-the-badge&logo=gmail&logoColor=10102B)](https://mail.google.com/mail/?view=cm&fs=1&to=dhruvsurana826@gmail.com)
 [![Resume](https://img.shields.io/badge/VIEW_RESUME-00C9D8?style=for-the-badge&logo=readthedocs&logoColor=10102B)](Dhruv_Surana_Resume.pdf)
